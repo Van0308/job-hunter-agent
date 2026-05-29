@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Env
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.tmp
+*.bak
+*.swp
+commit_history.txt
+
+# Runtime data
+memory/
+tasks/
+output/
+.transcripts/
+
+# Claude Code
+.claude/
+
+# Data (包含个人信息，不提交)
+data/resume/
